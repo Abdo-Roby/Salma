@@ -1,5 +1,5 @@
 // غيّر كلمة السر من هنا قبل ما تبعت الموقع لخطيبتك
-const SECRET_PASSWORD = "LOVE2026";
+const SECRET_PASSWORD = "2262011";
 
 // إنشاء نفس الأيقونات المتحركة في الخلفية على كل صفحات الموقع
 const floatingHearts = document.getElementById("floatingHearts");
